@@ -58,6 +58,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  other: {
+    "clave-site-verification": "lwkomod6ifp5z6vqsctp",
+  },
 };
 
 export default function RootLayout({
